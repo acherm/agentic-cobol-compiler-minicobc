@@ -1,0 +1,1656 @@
+{
+  "suite_dir_hint": "/Users/mathieuacher/SANDBOX/cobol-compiler-codex/external/gnucobol-full/tests/cobol85",
+  "modules": [
+    "NC",
+    "SM",
+    "IC",
+    "IF"
+  ],
+  "cases": [
+    {
+      "id": "IC/IC101A",
+      "source": "IC/IC101A.CBL",
+      "support_sources": [
+        "IC/lib/IC102A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC103A",
+      "source": "IC/IC103A.CBL",
+      "support_sources": [
+        "IC/lib/IC104A.CBL",
+        "IC/lib/IC105A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC106A",
+      "source": "IC/IC106A.CBL",
+      "support_sources": [
+        "IC/lib/IC107A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC108A",
+      "source": "IC/IC108A.CBL",
+      "support_sources": [
+        "IC/lib/IC109A.CBL",
+        "IC/lib/IC110A.CBL",
+        "IC/lib/IC111A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC112A",
+      "source": "IC/IC112A.CBL",
+      "support_sources": [
+        "IC/lib/IC113A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC114A",
+      "source": "IC/IC114A.CBL",
+      "support_sources": [
+        "IC/lib/IC115A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC116M",
+      "source": "IC/IC116M.CBL",
+      "support_sources": [
+        "IC/lib/IC117M.CBL",
+        "IC/lib/IC118M.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC201A",
+      "source": "IC/IC201A.CBL",
+      "support_sources": [
+        "IC/lib/IC202A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC203A",
+      "source": "IC/IC203A.CBL",
+      "support_sources": [
+        "IC/lib/IC204A.CBL",
+        "IC/lib/IC205A.CBL",
+        "IC/lib/IC206A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC207A",
+      "source": "IC/IC207A.CBL",
+      "support_sources": [
+        "IC/lib/IC208A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC209A",
+      "source": "IC/IC209A.CBL",
+      "support_sources": [
+        "IC/lib/IC210A.CBL",
+        "IC/lib/IC211A.CBL",
+        "IC/lib/IC212A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC213A",
+      "source": "IC/IC213A.CBL",
+      "support_sources": [
+        "IC/lib/IC214A.CBL",
+        "IC/lib/IC215A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC216A",
+      "source": "IC/IC216A.CBL",
+      "support_sources": [
+        "IC/lib/IC217A.CBL"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC222A",
+      "source": "IC/IC222A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC223A",
+      "source": "IC/IC223A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC224A",
+      "source": "IC/IC224A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC225A",
+      "source": "IC/IC225A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC226A",
+      "source": "IC/IC226A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC227A",
+      "source": "IC/IC227A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC228A",
+      "source": "IC/IC228A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC233A",
+      "source": "IC/IC233A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC234A",
+      "source": "IC/IC234A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC235A",
+      "source": "IC/IC235A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC237A",
+      "source": "IC/IC237A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IC/IC401M",
+      "source": "IC/IC401M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF101A",
+      "source": "IF/IF101A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF102A",
+      "source": "IF/IF102A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF103A",
+      "source": "IF/IF103A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF104A",
+      "source": "IF/IF104A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF105A",
+      "source": "IF/IF105A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF106A",
+      "source": "IF/IF106A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF107A",
+      "source": "IF/IF107A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF108A",
+      "source": "IF/IF108A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF109A",
+      "source": "IF/IF109A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF110A",
+      "source": "IF/IF110A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF111A",
+      "source": "IF/IF111A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF112A",
+      "source": "IF/IF112A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF113A",
+      "source": "IF/IF113A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF114A",
+      "source": "IF/IF114A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF115A",
+      "source": "IF/IF115A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF116A",
+      "source": "IF/IF116A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF117A",
+      "source": "IF/IF117A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF118A",
+      "source": "IF/IF118A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF119A",
+      "source": "IF/IF119A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF120A",
+      "source": "IF/IF120A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF121A",
+      "source": "IF/IF121A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF122A",
+      "source": "IF/IF122A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF123A",
+      "source": "IF/IF123A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF124A",
+      "source": "IF/IF124A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF125A",
+      "source": "IF/IF125A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF126A",
+      "source": "IF/IF126A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF127A",
+      "source": "IF/IF127A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF128A",
+      "source": "IF/IF128A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF129A",
+      "source": "IF/IF129A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF130A",
+      "source": "IF/IF130A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF131A",
+      "source": "IF/IF131A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF132A",
+      "source": "IF/IF132A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF133A",
+      "source": "IF/IF133A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF134A",
+      "source": "IF/IF134A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF135A",
+      "source": "IF/IF135A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF136A",
+      "source": "IF/IF136A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF137A",
+      "source": "IF/IF137A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF138A",
+      "source": "IF/IF138A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF139A",
+      "source": "IF/IF139A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF140A",
+      "source": "IF/IF140A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF141A",
+      "source": "IF/IF141A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF142A",
+      "source": "IF/IF142A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF401M",
+      "source": "IF/IF401M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF402M",
+      "source": "IF/IF402M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "IF/IF403M",
+      "source": "IF/IF403M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC101A",
+      "source": "NC/NC101A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC102A",
+      "source": "NC/NC102A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC103A",
+      "source": "NC/NC103A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC104A",
+      "source": "NC/NC104A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC105A",
+      "source": "NC/NC105A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC106A",
+      "source": "NC/NC106A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC107A",
+      "source": "NC/NC107A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC108M",
+      "source": "NC/NC108M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC109M",
+      "source": "NC/NC109M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC110M",
+      "source": "NC/NC110M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC111A",
+      "source": "NC/NC111A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC112A",
+      "source": "NC/NC112A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC113M",
+      "source": "NC/NC113M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC114M",
+      "source": "NC/NC114M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC115A",
+      "source": "NC/NC115A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC116A",
+      "source": "NC/NC116A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC117A",
+      "source": "NC/NC117A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC118A",
+      "source": "NC/NC118A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC119A",
+      "source": "NC/NC119A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC120A",
+      "source": "NC/NC120A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC121M",
+      "source": "NC/NC121M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC122A",
+      "source": "NC/NC122A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC123A",
+      "source": "NC/NC123A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC124A",
+      "source": "NC/NC124A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC125A",
+      "source": "NC/NC125A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC126A",
+      "source": "NC/NC126A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC127A",
+      "source": "NC/NC127A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC131A",
+      "source": "NC/NC131A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC132A",
+      "source": "NC/NC132A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC133A",
+      "source": "NC/NC133A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC134A",
+      "source": "NC/NC134A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC135A",
+      "source": "NC/NC135A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC136A",
+      "source": "NC/NC136A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC137A",
+      "source": "NC/NC137A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC138A",
+      "source": "NC/NC138A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC139A",
+      "source": "NC/NC139A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC140A",
+      "source": "NC/NC140A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC141A",
+      "source": "NC/NC141A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC170A",
+      "source": "NC/NC170A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC171A",
+      "source": "NC/NC171A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC172A",
+      "source": "NC/NC172A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC173A",
+      "source": "NC/NC173A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC174A",
+      "source": "NC/NC174A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC175A",
+      "source": "NC/NC175A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC176A",
+      "source": "NC/NC176A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC177A",
+      "source": "NC/NC177A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC201A",
+      "source": "NC/NC201A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC202A",
+      "source": "NC/NC202A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC203A",
+      "source": "NC/NC203A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC204M",
+      "source": "NC/NC204M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC205A",
+      "source": "NC/NC205A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC206A",
+      "source": "NC/NC206A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC207A",
+      "source": "NC/NC207A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC208A",
+      "source": "NC/NC208A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC209A",
+      "source": "NC/NC209A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC210A",
+      "source": "NC/NC210A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC211A",
+      "source": "NC/NC211A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC214M",
+      "source": "NC/NC214M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC215A",
+      "source": "NC/NC215A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC216A",
+      "source": "NC/NC216A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC217A",
+      "source": "NC/NC217A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC218A",
+      "source": "NC/NC218A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC219A",
+      "source": "NC/NC219A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC220M",
+      "source": "NC/NC220M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC221A",
+      "source": "NC/NC221A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC222A",
+      "source": "NC/NC222A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC223A",
+      "source": "NC/NC223A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC224A",
+      "source": "NC/NC224A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC225A",
+      "source": "NC/NC225A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC231A",
+      "source": "NC/NC231A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC232A",
+      "source": "NC/NC232A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC233A",
+      "source": "NC/NC233A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC234A",
+      "source": "NC/NC234A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC235A",
+      "source": "NC/NC235A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC236A",
+      "source": "NC/NC236A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC237A",
+      "source": "NC/NC237A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC238A",
+      "source": "NC/NC238A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC239A",
+      "source": "NC/NC239A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC240A",
+      "source": "NC/NC240A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC241A",
+      "source": "NC/NC241A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC242A",
+      "source": "NC/NC242A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC243A",
+      "source": "NC/NC243A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC244A",
+      "source": "NC/NC244A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC245A",
+      "source": "NC/NC245A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC246A",
+      "source": "NC/NC246A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC247A",
+      "source": "NC/NC247A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC248A",
+      "source": "NC/NC248A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC250A",
+      "source": "NC/NC250A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC251A",
+      "source": "NC/NC251A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC252A",
+      "source": "NC/NC252A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC253A",
+      "source": "NC/NC253A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC254A",
+      "source": "NC/NC254A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC302M",
+      "source": "NC/NC302M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC303M",
+      "source": "NC/NC303M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "NC/NC401M",
+      "source": "NC/NC401M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM101A",
+      "source": "SM/SM101A.CBL",
+      "support_sources": [
+        "SM/SM102A.SUB"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM103A",
+      "source": "SM/SM103A.CBL",
+      "support_sources": [
+        "SM/SM104A.SUB"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM105A",
+      "source": "SM/SM105A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM106A",
+      "source": "SM/SM106A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM107A",
+      "source": "SM/SM107A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM201A",
+      "source": "SM/SM201A.CBL",
+      "support_sources": [
+        "SM/SM202A.SUB"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM203A",
+      "source": "SM/SM203A.CBL",
+      "support_sources": [
+        "SM/SM204A.SUB"
+      ],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM205A",
+      "source": "SM/SM205A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM206A",
+      "source": "SM/SM206A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM207A",
+      "source": "SM/SM207A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM208A",
+      "source": "SM/SM208A.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM301M",
+      "source": "SM/SM301M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    },
+    {
+      "id": "SM/SM401M",
+      "source": "SM/SM401M.CBL",
+      "support_sources": [],
+      "args": [],
+      "stdin": "",
+      "free_form": false,
+      "origin": "prepared-from-newcob.val"
+    }
+  ]
+}

@@ -1,3 +1,18 @@
+> ## 🧪 Research artifact of the coding-agents COBOL study
+>
+> This repository is **`COMPILER-COBOL-CODEX`** (folder `cobol-compiler-codex`), one of **16 COBOL systems
+> developed from scratch by frontier coding agents** in the multi-case study
+> *Coding Agents Develop COBOL Systems: Evidence from a Multi-Case Empirical Study* (2026).
+>
+> **What it is:** minicobc, a COBOL-to-C compiler written in COBOL.
+> **Oracle:** differential execution against GnuCOBOL, including a subset of the GnuCOBOL cobol85 suite.
+> **Built by:** Codex (`gpt-5.4`) in recorded sessions: 97 substantive prompts,
+> 11.0 active hours, 11,680 lines of COBOL, difficulty Very-High.
+>
+> The code, documentation, and git history are preserved as the agent produced them
+> (treat them as research artifacts). Study hub with all 16 systems, the analysis
+> pipeline, session logs, and replay packs: **https://github.com/acherm/agentic-cobol-study**
+
 # MiniCOBC
 
 `MiniCOBC` is a small COBOL compiler written in COBOL. It compiles a practical COBOL subset into C, then `gcc` turns that generated C into native executables. The project is validated not only on small sample programs, but also on non-trivial COBOL codebases including Game of 15 from [`acherm/agentic-cobol-game15tictactoe`](https://github.com/acherm/agentic-cobol-game15tictactoe) at [commit `4ae3129`](https://github.com/acherm/agentic-cobol-game15tictactoe/commit/4ae3129ad1f5b6a81cb28c075864781891c0e7a1), the chess engine from [`acherm/agentic-chessengine-cobol-codex`](https://github.com/acherm/agentic-chessengine-cobol-codex) at [commit `faf0f16`](https://github.com/acherm/agentic-chessengine-cobol-codex/commit/faf0f163e9b2b4b6475262fc8f00fcaeeedf4919), the SDL2-based Flappy Bird repo from [`acherm/agentic-cobol-pygame`](https://github.com/acherm/agentic-cobol-pygame) at [commit `b2095a1`](https://github.com/acherm/agentic-cobol-pygame/commit/b2095a1ce046cb654bff9e072c96e1ce4d2b11d9), and the COBOL portion of DOOM from [`acherm/agentic-cobol-doom`](https://github.com/acherm/agentic-cobol-doom) at [commit `18ce52b`](https://github.com/acherm/agentic-cobol-doom/commit/18ce52b3f7dd4d6d229d4a743513c39960959b44), alongside the local test corpus and bootstrap checks.

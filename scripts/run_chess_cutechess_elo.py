@@ -132,13 +132,14 @@ def parse_finished_games(stdout):
     return results
 
 
-def render_markdown(repo, commit, stockfish_banner, stockfish_binary, openings_file, tc, rounds, games_per_round, build_ms, score, elo, finished_games, raw_log_path, pgn_path):
+def render_markdown(repo, commit, stockfish_banner, stockfish_binary, stockfish_skill, openings_file, tc, rounds, games_per_round, build_ms, score, elo, finished_games, raw_log_path, pgn_path):
     lines = []
     lines.append("# Cutechess Elo Match")
     lines.append("")
     lines.append("- Format: real end-to-end UCI games via `cutechess-cli`")
     lines.append("- MiniCOBC engine: generic `COBOCHESS` build, run through an unbuffered UCI wrapper")
-    lines.append("- Opponent: Stockfish skill 0")
+    lines.append(f"- Opponent: Stockfish skill {stockfish_skill}")
+    lines.append("- Adjudication: disabled; games must finish naturally by normal chess rules or time")
     lines.append(f"- Repo: `{repo}`")
     lines.append(f"- Commit: `{commit}`")
     lines.append(f"- Stockfish: `{stockfish_banner}`")
@@ -194,12 +195,6 @@ def main():
     parser.add_argument("--games-per-round", type=int, default=2)
     parser.add_argument("--skill", type=int, default=0)
     parser.add_argument("--openings", default=str(DEFAULT_OPENINGS))
-    parser.add_argument("--draw-movenumber", type=int, default=50)
-    parser.add_argument("--draw-movecount", type=int, default=8)
-    parser.add_argument("--draw-score", type=int, default=10)
-    parser.add_argument("--resign-movecount", type=int, default=4)
-    parser.add_argument("--resign-score", type=int, default=700)
-    parser.add_argument("--maxmoves", type=int, default=140)
     parser.add_argument("--timemargin", type=int, default=1000)
     args = parser.parse_args()
 
@@ -263,16 +258,6 @@ def main():
         str(args.games_per_round),
         "-rounds",
         str(args.rounds),
-        "-draw",
-        f"movenumber={args.draw_movenumber}",
-        f"movecount={args.draw_movecount}",
-        f"score={args.draw_score}",
-        "-resign",
-        f"movecount={args.resign_movecount}",
-        f"score={args.resign_score}",
-        "twosided=true",
-        "-maxmoves",
-        str(args.maxmoves),
         "-concurrency",
         "1",
         "-recover",
@@ -329,6 +314,7 @@ def main():
         commit,
         stockfish_banner,
         stockfish_binary,
+        args.skill,
         openings_file,
         args.tc,
         args.rounds,

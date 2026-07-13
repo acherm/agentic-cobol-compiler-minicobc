@@ -24,6 +24,7 @@ diff -u expected/generic/call_ref.txt build/out/call_ref.txt
 diff -u expected/generic/multiline_call.txt build/out/multiline_call.txt
 diff -u expected/generic/multiline_compute.txt build/out/multiline_compute.txt
 diff -u expected/generic/multiline_if.txt build/out/multiline_if.txt
+diff -u expected/generic/else_if_chain.txt build/out/else_if_chain.txt
 diff -u expected/generic/evaluate_value.txt build/out/evaluate_value.txt
 diff -u expected/generic/evaluate_true.txt build/out/evaluate_true.txt
 diff -u expected/generic/evaluate_inline.txt build/out/evaluate_inline.txt

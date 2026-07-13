@@ -52,6 +52,12 @@ Purpose:
 
 The detailed design notes live in `benchmark/optimization-suite.md`.
 
+### NIST / COBOL85 starter harness
+
+There is also a separate first-pass runner for reusing a local extracted `cobol85` tree from the GnuCOBOL test infrastructure as a differential corpus for `minicobc`.
+
+That runner is documented in `benchmark/nist-cobol85.md` and is intentionally separate from the main benchmark manifest because it depends on a local suite tree and needs conservative case filtering.
+
 ### Compatibility suite
 
 These are the five richer programs from `acherm/agentic-cobol-game15tictactoe` at commit `4ae3129ad1f5b6a81cb28c075864781891c0e7a1`:
